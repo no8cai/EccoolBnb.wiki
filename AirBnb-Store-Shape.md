@@ -19,6 +19,10 @@ store = {
       Owner: {
         ownerData,
       },
+    userspots:{
+      [spotId]: {
+        spotData,
+      },
     },
   },
   // Again the idea here is two have separate slices for the different data responses you receive from your routes.
