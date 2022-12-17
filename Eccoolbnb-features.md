@@ -35,9 +35,7 @@
 
 * The users can gain access to the edit and delete features in the user management center as well. 
 
-
-## (continue adding new features)
-## Future features:
+## Future features(continue adding new features):
 
 ### Review images add-on
 
