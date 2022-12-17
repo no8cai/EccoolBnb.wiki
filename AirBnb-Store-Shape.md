@@ -13,14 +13,13 @@ store = {
       optionalOrderedList: [],
     },
     // Notice singleSpot has more data that the allSpots slice. Review your API Docs for more information.
-    singlespot: {
-       [spotId]: {
+    singlespot:{
       spotData,
       SpotImages: [imagesData],
       Owner: {
         ownerData,
-      },
-     }
+      }
+    }
     userspots:{
       [spotId]: {
         spotData,
