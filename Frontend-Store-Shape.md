@@ -1,18 +1,20 @@
 ```
+// Redux store for datas
 store = {
+  // For the log-in user data information
   session: {},
+  // For the spot information. This state have 3 slice of dataset.
   spot: {
-    // Notice there are two slices of state within spots. This is to handle your two different routes for getting a spot.
-    // Refer to your API Docs to get more information.
+    //Hold information for landing page. 
     allspots: {
       [spotId]: {
         spotData,
       },
-      // These optional ordered lists are for you to be able to store an order in which you want your data displayed.
-      // you can do this on the frontend instead of in your slice is state which is why it is optional.
+      // These optional ordered lists are for developer to be able to store an order as data displayed.
+      // developer can do this on the frontend instead of in developer's slice is state which is why it is optional.
       optionalOrderedList: [],
     },
-    // Notice singleSpot has more data that the allSpots slice. Review your API Docs for more information.
+    // singleSpot has more data that the allSpots slice. Review your API Docs for more information.
     singlespot:{
       spotData,
       SpotImages: [imagesData],
@@ -20,14 +22,14 @@ store = {
         ownerData,
       }
     }
+    //userspots store the logged user information for the spots belong to current user.
     userspots:{
       [spotId]: {
         spotData,
       },
     },
   },
-  // Again the idea here is two have separate slices for the different data responses you receive from your routes.
-  // For example, you could use each of these slices specifically for the component you are dealing with on the frontend.
+  // Review has two separate slices for the different data responses received from API routes.
   review: {
     // When on a single spot, use the spot slice.
     spot: {
